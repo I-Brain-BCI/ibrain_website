@@ -19,28 +19,29 @@ superuser: false
 role: Director of the Nanofab Facility
 
 organizations:
-  - name: Tsinghua University
-    url: 'https://www.tsinghua.edu.cn'
+  - name: 1. Shenzhen Medical Academy of Research and Translation; Zhejiang University; National Astronomical Observatories, Chinese Academy of Sciences; ShanghaiTech University
+  
+
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include brain-computer interfaces, neural signal processing, and neurotechnology.
+bio:  
 
 interests:
-  - Brain-Computer Interface
-  - Neural Signal acquisition and stimulation
-  - Neurotechnology
+  - Brain-computer interfaces and neural interfacing technologies
+  - Nanofabrication, quantum sensors, and superconducting devices
+  - Advanced instrumentation for neuroscience and scientific research
 
 education:
   courses:
-    - course: Postdoctoral Researcher(Current)
-      institution: Tsinghua University
-      year: 2025
     - course: PhD degree
-      institution: Tsinghua University
-      year: 2020
+      institution: University of Colorado at Boulder, Colorado, USA
+      year: 2019
+    - course: Master's degree
+      institution: University of Colorado at Boulder, Colorado, USA(Dual diploma: Physics and Computer Science)
+      year: 2017
     - course: Bachelor's Degree
-      institution: Huazhong University of Science and Technology
-      year: 2016
+      institution: Jilin University
+      year: 2012
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
 email: ''
@@ -54,4 +55,4 @@ user_groups:
   - Nanofab Facility
 ---
 
-Dr. Xiaohang Zhang is the Director of the Nanofabrication Facility at i-BRAIN and an adjunct professor at Zhejiang University, as well as a guest research scientist at the National Astronomical Observatories, Chinese Academy of Sciences, and ShanghaiTech University. He previously worked at the National Institute of Standards and Technology (NIST) in the United States, Alibaba Quantum Lab, and Zhejiang Laboratory. Dr. Zhang’s expertise spans nanofabrication, quantum sensors, superconducting devices, cryogenic systems, and advanced astronomical instrumentation. He is currently focused on developing transformative brain-computer interfaces (BCIs) that blur the distinction between electronics and the brain.
+Dr. Xiaohang Zhang is Director of the Nanofabrication Facility at i-BRAIN, Shenzhen Medical Academy of Research and Translation, an adjunct associate professor at Zhejiang University, and a guest research scientist at the National Astronomical Observatories of the Chinese Academy of Sciences and ShanghaiTech University. His previous appointments include the U.S. National Institute of Standards and Technology (NIST), Alibaba DAMO Academy Quantum Lab, and Zhejiang Laboratory. His expertise spans nanofabrication, quantum sensors, superconducting devices, cryogenic systems, and advanced astronomical instrumentation. He is now focused on developing transformative brain-computer interfaces that bridge electronics and the brain. Dr. Zhang is a Senior Member of URSI and a recipient of an IEEE CSC Fellowship.
