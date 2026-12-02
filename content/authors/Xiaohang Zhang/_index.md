@@ -19,12 +19,13 @@ superuser: false
 role: Director of the Nanofab Facility
 
 organizations:
-  - name: 1. Shenzhen Medical Academy of Research and Translation; Zhejiang University; National Astronomical Observatories, Chinese Academy of Sciences; ShanghaiTech University
+  - name: Shenzhen Medical Academy of Research and Translation; Zhejiang University; National Astronomical Observatories, Chinese Academy of Sciences; ShanghaiTech University
+
   
 
 
 # Short bio (displayed in user profile at end of posts)
-bio:  
+bio:   
 
 interests:
   - Brain-computer interfaces and neural interfacing technologies
@@ -37,7 +38,7 @@ education:
       institution: University of Colorado at Boulder, Colorado, USA
       year: 2019
     - course: Master's degree
-      institution: University of Colorado at Boulder, Colorado, USA(Dual diploma: Physics and Computer Science)
+      institution: University of Colorado at Boulder, Colorado, USA(Dual diploma:Physics and Computer Science)
       year: 2017
     - course: Bachelor's Degree
       institution: Jilin University
