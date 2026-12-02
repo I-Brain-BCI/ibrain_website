@@ -19,7 +19,7 @@ role: Associate Research Professor
 
 organizations:
   - name: Institute for Brain Research Advanced Interfaces and Neurotechnologies (i-BRAIN); Tsinghua Shenzhen International Graduate School, Tsinghua University
-    url: 'https://www.tsinghua.edu.cn'
+    url:  
 
 # Short bio (displayed in user profile at end of posts)
 bio:  
