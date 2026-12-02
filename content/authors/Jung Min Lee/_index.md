@@ -15,11 +15,31 @@ authors:
 superuser: false
 
 # Role/position
-role: Research Associate Professor
+role: Associate Research Professor
 
+organizations:
+  - name: Institute for Brain Research Advanced Interfaces and Neurotechnologies (i-BRAIN); Tsinghua Shenzhen International Graduate School, Tsinghua University
+    url: 'https://www.tsinghua.edu.cn'
 
+# Short bio (displayed in user profile at end of posts)
+bio:  
 
+interests:
+  - Tissue-like bioelectronics and neural interfaces
+  - High-density brain-computer interfaces and CMOS-integrated bioelectronics
+  - Three-dimensional recording and modulation of brain-wide activity
 
+education:
+  courses:
+    - course: PhD degree
+      institution: Hanyang University
+      year: 2015
+    - course: Master's degree
+      institution: Hanyang University
+      year: 2011
+    - course: Bachelor's Degree
+      institution: Hanyang University
+      year: 2009
 # Enter email to display Gravatar (if Gravatar enabled in Config)
 email: ''
 

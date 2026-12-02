@@ -18,7 +18,29 @@ superuser: false
 # Role/position
 role: Director of the Nanofab Facility
 
+organizations:
+  - name: Tsinghua University
+    url: 'https://www.tsinghua.edu.cn'
 
+# Short bio (displayed in user profile at end of posts)
+bio: My research interests include brain-computer interfaces, neural signal processing, and neurotechnology.
+
+interests:
+  - Brain-Computer Interface
+  - Neural Signal acquisition and stimulation
+  - Neurotechnology
+
+education:
+  courses:
+    - course: Postdoctoral Researcher(Current)
+      institution: Tsinghua University
+      year: 2025
+    - course: PhD degree
+      institution: Tsinghua University
+      year: 2020
+    - course: Bachelor's Degree
+      institution: Huazhong University of Science and Technology
+      year: 2016
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
 email: ''
