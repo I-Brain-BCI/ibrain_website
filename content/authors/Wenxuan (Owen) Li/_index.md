@@ -1,6 +1,6 @@
 ---
 # Display name
-title: Wenxuan (Owen) Li 
+title: Wenxuan(Owen) Li 
 
 # Full name (for SEO)
 first_name: Wenxuan
@@ -9,7 +9,7 @@ sequence_weight: 6
 
 # Username (this should match the folder name)
 authors:
-  - Wenxuan (Owen) Li 
+  - Wenxuan(Owen) Li 
 
 # Is this the primary user of the site?
 superuser: false
@@ -33,7 +33,7 @@ interests:
 
 education:
   courses:
-    - course: PhD in Brain-Computer Interface (Current)
+    - course: PhD (Current)
       institution: Westlake University (joint program with SMART)
     - course: Master's Degree
       institution: Duke University
