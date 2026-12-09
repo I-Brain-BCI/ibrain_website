@@ -15,7 +15,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Faculty Assistant
+role: Facility Assistant
 
 
 
