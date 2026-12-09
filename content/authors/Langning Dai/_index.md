@@ -31,7 +31,7 @@ interests:
 
 education:
   courses:
-    - course: PhD in Brain-Computer Interface (Current)
+    - course: PhD (Current)
       institution: Tsinghua University
     - course: Bachelor's Degree
       institution: Tsinghua University

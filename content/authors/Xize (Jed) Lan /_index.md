@@ -32,7 +32,7 @@ interests:
 
 education:
   courses:
-    - course: PhD in Brain-Computer Interface (Current)
+    - course: PhD (Current)
       institution: Tsinghua University
     - course: Master's Degree
       institution: Imperial College London
