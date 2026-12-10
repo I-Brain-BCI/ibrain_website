@@ -5,7 +5,7 @@ authors:
 - Honghui Zheng
 - Xiao Fan
 - Xiaohang Zhang
-- Charles M.Lieber
+- Charles M. Lieber
 author_notes:
 - "Corresponding author"
 - ""
