@@ -25,7 +25,7 @@ organizations:
     url: 'https://www.tsinghua.edu.cn'
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include brain-computer interfaces, neural signal processing, and neurotechnology.
+bio:  
 
 interests:
   - Brain-Computer Interface
