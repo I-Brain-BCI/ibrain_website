@@ -2,10 +2,10 @@
 title: "Brain-computer interface roadmap for three-dimensional innervation, recording and modulation of brain-wide activity"
 authors:
 - Jung Min Lee
-- Honehui Zheng
+- Honghui Zheng
 - Xiao Fan
 - Xiaohang Zhang
-- Charles M. Lieber
+- Charles M.Lieber
 author_notes:
 - "Corresponding author"
 - ""
