@@ -11,7 +11,13 @@ sections:
       slides:
       - title: '<span style="color: #000; font-weight: bold;"><em>i-BRAIN</em> Nanofab Facilities</span>'
         content: 
-          '<span style="color: #000; font-size: 20px; line-height: 1.1 !important;"><em>i-BRAIN</em> encompasses advanced research laboratories, unique nanofabrication facilities and a positive, interdisciplinary culture designed to create a globally influential innovation hub that leverages resources across science, engineering and medicine to create disruptive BCI technologies and the uniquely trained young talent that drive translation and commercialization to treat human brain diseases.</span>'
+          'The i-BRAIN nanofabrication facility is focused on world-leading research in soft electronics with an emphasis on brain-computer interfaces (BCIs). 
+          
+          - Enable pioneering basic research in soft electronics and BCIs through advanced tools and an interdisciplinary research culture.
+          - Pattern deep-submicron features across full wafers in polymer-based and other soft-electronic materials, using consistent wafer-scale tools and a complete set of photolithography processes.
+          - Bridge scales in neuroscience and device engineering—from nanometer-scale features to interfaces designed for large organs and biological systems—by combining soft, adaptable materials with state-of-the-art CMOS-based BCI technology.
+          - Accelerate reproducible prototyping and translation, supporting research collaborations and clinical human studies that can lay the groundwork for future commercialization.
+          - Prepare the next generation of leaders through training that equips young scientists to advance academic research and bring new technologies toward practical use'
 
         align: left
         background:
