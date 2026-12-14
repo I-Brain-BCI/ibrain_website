@@ -83,9 +83,9 @@ sections:
           <div id="overview" class="content-panel" style="display: block;">
             <h3 style="color: #8B1538; margin-bottom: 15px;">🏢 Facility Overview</h3>
             <p>The <strong><em>i-BRAIN Nanofabrication Facility</em></strong> is a user facility with a focus on soft electronics. Its combination of advanced cleanroom tools and integrated fabrication capabilities provides researchers a place to develop and prototype advanced devices for this fast-growing field. The facility offers 550 m² of Class 100 cleanroom space and 400 m² of Class 1000 service and equipment areas, supporting wafers up to 200 mm. 
-            The cleanroom is organized into three bays that cover the full micro- and nanofabrication flow:
-            <li><strong>Lithography<strong>: a DUV scanner with an automated coater/developer track, a mask aligner, and a maskless aligner.
-            <strong>Thin-film deposition<strong>: two e-beam evaporators for metals.<li>
+            <li>The cleanroom is organized into three bays that cover the full micro- and nanofabrication flow:
+            <li>Lithography: a DUV scanner with an automated coater/developer track, a mask aligner, and a maskless aligner.
+            <li><strong>Thin-film deposition<strong>: two e-beam evaporators for metals.<li>
             <strong>Etching, stripping, and thermal processing<strong>: a plasma asher, an automated lift-off system, a rapid thermal processing (RTP) system, and process fume hoods for wet processing.
             <strong>Metrology and characterization<strong>: a CD-SEM and a surface profiler.
             By bringing these capabilities together in a user-focused environment, i-BRAIN supports the full journey from imagining a new device design, to state-of-the-art fabrication and device characterization. Our goal is to help researchers turn soft-electronics ideas into working prototypes.
