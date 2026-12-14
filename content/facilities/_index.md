@@ -36,7 +36,7 @@ sections:
       # Duration of transition between slides (in ms)
       interval: 2000
       spacing:
-        padding: ['0', '0', '0', '0']  # 上、右、下、左的padding，将下边距设为0
+        padding: ['100px', '0', '20px', '0']  # 增加顶部边距使文字下移，保持底部间距以实现垂直居中感
 
 
   # - block: hero
