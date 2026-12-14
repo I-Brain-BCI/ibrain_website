@@ -82,9 +82,9 @@ sections:
         <div class="facility-content" style="margin-top: 20px; padding: 20px; background: #f8f9fa; border-radius: 8px; min-height: 200px;">
           <div id="overview" class="content-panel" style="display: block;">
             <h3 style="color: #8B1538; margin-bottom: 15px;">🏢 Facility Overview</h3>
-            <p>The <strong><em>i-BRAIN Nanofabrication Facility</em></strong> is a user facility with a focus on soft electronics. Its combination of advanced cleanroom tools and integrated fabrication capabilities provides researchers a place to develop and prototype advanced devices for this fast-growing field. The facility offers 550 m² of Class 100 cleanroom space and 400 m² of Class 1000 service and equipment areas, supporting wafers up to 200 mm.
+            <p>The <strong><em>i-BRAIN Nanofabrication Facility</em></strong> is a user facility with a focus on soft electronics. Its combination of advanced cleanroom tools and integrated fabrication capabilities provides researchers a place to develop and prototype advanced devices for this fast-growing field. The facility offers 550 m² of Class 100 cleanroom space and 400 m² of Class 1000 service and equipment areas, supporting wafers up to 200 mm.</p>
 
-            The cleanroom is organized into three bays that cover the full micro- and nanofabrication flow:</p>
+            <p>The cleanroom is organized into <strong>three main bays</strong> that cover the full micro- and nanofabrication flow:</p>
             <ul style="padding-left: 1.2rem; margin-top: 0;">
             <li><strong>Lithography</strong>: a DUV scanner with an automated coater/developer track, a mask aligner, and a maskless aligner.</li>
             <li><strong>Thin-film deposition</strong>: two e-beam evaporators for metals.</li>
