@@ -11,14 +11,16 @@ sections:
       slides:
       - title: '<span style="color: #000; font-weight: bold;"><em>i-BRAIN</em> Nanofab Facilities</span>'
         content: |
-          <div style="font-size: 0.9rem; line-height: 1.5;">
-          **The i-BRAIN nanofabrication facility is focused on world-leading research in soft electronics with an emphasis on brain-computer interfaces (BCIs).** 
+          <div style="font-size: 0.9rem; line-height: 1.6;">
+          <strong>The i-BRAIN nanofabrication facility is focused on world-leading research in soft electronics with an emphasis on brain-computer interfaces (BCIs).</strong><br><br>
 
-          - **Enable pioneering basic research** in soft electronics and BCIs through advanced tools and an interdisciplinary research culture.
-          - **Pattern deep-submicron features across full wafers** in polymer-based and other soft-electronic materials, using consistent wafer-scale tools and a complete set of photolithography processes.
-          - **Bridge scales in neuroscience and device engineering**—from nanometer-scale features to interfaces designed for large organs and biological systems—by combining soft, adaptable materials with state-of-the-art CMOS-based BCI technology.
-          - **Accelerate reproducible prototyping and translation**, supporting research collaborations and clinical human studies that can lay the groundwork for future commercialization.
-          - **Prepare the next generation of leaders** through training that equips young scientists to advance academic research and bring new technologies toward practical use.
+          <ul style="padding-left: 1.2rem; margin-top: 0;">
+            <li><strong>Enable pioneering basic research</strong> in soft electronics and BCIs through advanced tools and an interdisciplinary research culture.</li>
+            <li><strong>Pattern deep-submicron features across full wafers</strong> in polymer-based and other soft-electronic materials, using consistent wafer-scale tools and a complete set of photolithography processes.</li>
+            <li><strong>Bridge scales in neuroscience and device engineering</strong>—from nanometer-scale features to interfaces designed for large organs and biological systems—by combining soft, adaptable materials with state-of-the-art CMOS-based BCI technology.</li>
+            <li><strong>Accelerate reproducible prototyping and translation</strong>, supporting research collaborations and clinical human studies that can lay the groundwork for future commercialization.</li>
+            <li><strong>Prepare the next generation of leaders</strong> through training that equips young scientists to advance academic research and bring new technologies toward practical use.</li>
+          </ul>
           </div>
 
         align: left
