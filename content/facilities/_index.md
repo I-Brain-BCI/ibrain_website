@@ -86,9 +86,9 @@ sections:
             The cleanroom is organized into three bays that cover the full micro- and nanofabrication flow:
             <li>Lithography: a DUV scanner with an automated coater/developer track, a mask aligner, and a maskless aligner.
             <li>Thin-film deposition: two e-beam evaporators for metals.
-            <li>Etching, stripping, and thermal processing<strong>: a plasma asher, an automated lift-off system, a rapid thermal processing (RTP) system, and process fume hoods for wet processing.
+            <li>Etching, stripping, and thermal processing: a plasma asher, an automated lift-off system, a rapid thermal processing (RTP) system, and process fume hoods for wet processing.
             <li>Metrology and characterization: a CD-SEM and a surface profiler.
-            By bringing these capabilities together in a user-focused environment, i-BRAIN supports the full journey from imagining a new device design, to state-of-the-art fabrication and device characterization. Our goal is to help researchers turn soft-electronics ideas into working prototypes.
+            <li>By bringing these capabilities together in a user-focused environment, i-BRAIN supports the full journey from imagining a new device design, to state-of-the-art fabrication and device characterization. Our goal is to help researchers turn soft-electronics ideas into working prototypes.
           </ul>
           </p>
 
