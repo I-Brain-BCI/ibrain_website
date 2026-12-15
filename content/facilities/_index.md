@@ -72,7 +72,8 @@ sections:
         <div class="facility-navbar" style="background: #6B5E4E; margin-top: 20px; overflow: hidden; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
           <div class="d-flex justify-content-center flex-wrap">
             <button class="nav-btn" data-target="overview" style="background: transparent; border: none; color: white; padding: 12px 20px; cursor: pointer; transition: all 0.3s; border-right: 1px solid rgba(255,255,255,0.2); font-weight: 500; flex: 1; text-align: center;" onmouseover="this.style.background='rgba(255,255,255,0.1)'" onmouseout="this.style.background='transparent'">Overview</button>
-            <button class="nav-btn" data-target="lithography-bay" style="background: transparent; border: none; color: white; padding: 12px 20px; cursor: pointer; transition: all 0.3s; border-right: 1px solid rgba(255,255,255,0.2); font-weight: 500; flex: 1; text-align: center;" onmouseover="this.style.background='rgba(255,255,255,0.1)'" onmouseout="this.style.background='transparent'">Lithography Bay</button>
+            <button class="nav-btn" data-target="duv-litho" style="background: transparent; border: none; color: white; padding: 12px 20px; cursor: pointer; transition: all 0.3s; border-right: 1px solid rgba(255,255,255,0.2); font-weight: 500; flex: 1; text-align: center;" onmouseover="this.style.background='rgba(255,255,255,0.1)'" onmouseout="this.style.background='transparent'">DUV Litho</button>
+            <button class="nav-btn" data-target="uv-litho" style="background: transparent; border: none; color: white; padding: 12px 20px; cursor: pointer; transition: all 0.3s; border-right: 1px solid rgba(255,255,255,0.2); font-weight: 500; flex: 1; text-align: center;" onmouseover="this.style.background='rgba(255,255,255,0.1)'" onmouseout="this.style.background='transparent'">UV Litho</button>
             <button class="nav-btn" data-target="deposition-bay" style="background: transparent; border: none; color: white; padding: 12px 20px; cursor: pointer; transition: all 0.3s; border-right: 1px solid rgba(255,255,255,0.2); font-weight: 500; flex: 1; text-align: center;" onmouseover="this.style.background='rgba(255,255,255,0.1)'" onmouseout="this.style.background='transparent'">Deposition Bay</button>
             <button class="nav-btn" data-target="metrology-other-bay" style="background: transparent; border: none; color: white; padding: 12px 20px; cursor: pointer; transition: all 0.3s; font-weight: 500; flex: 1; text-align: center;" onmouseover="this.style.background='rgba(255,255,255,0.1)'" onmouseout="this.style.background='transparent'">Metrology & Other Bay</button>
           </div>
@@ -84,10 +85,10 @@ sections:
             <h3 style="color: #8B1538; margin-bottom: 15px;">🏢 Facility Overview</h3>
             <p>The <strong><em>i-BRAIN Nanofabrication Facility</em></strong> is a user facility with a focus on soft electronics. Its combination of advanced cleanroom tools and integrated fabrication capabilities provides researchers a place to develop and prototype advanced devices for this fast-growing field. The facility offers 550 m² of Class 100 cleanroom space and 400 m² of Class 1000 service and equipment areas, supporting wafers up to 200 mm. 
             The cleanroom is organized into three bays that cover the full micro- and nanofabrication flow:
-            <li>Lithography: a DUV scanner with an automated coater/developer track, a mask aligner, and a maskless aligner.
-            <li>Thin-film deposition: two e-beam evaporators for metals.
-            <li>Etching, stripping, and thermal processing: a plasma asher, an automated lift-off system, a rapid thermal processing (RTP) system, and process fume hoods for wet processing.
-            <li>Metrology and characterization: a CD-SEM and a surface profiler.
+            <li><strong>Lithography:</strong> a DUV scanner with an automated coater/developer track, a mask aligner, and a maskless aligner.
+            <li><strong>Thin-film deposition:</strong> two e-beam evaporators for metals.
+            <li><strong>Etching, stripping, and thermal processing:<strong> a plasma asher, an automated lift-off system, a rapid thermal processing (RTP) system, and process fume hoods for wet processing.
+            <li><strong>Metrology and characterization:<strong> a CD-SEM and a surface profiler.
             <br>By bringing these capabilities together in a user-focused environment, i-BRAIN supports the full journey from imagining a new device design, to state-of-the-art fabrication and device characterization. Our goal is to help researchers turn soft-electronics ideas into working prototypes.
           </ul>
           </p>
@@ -95,10 +96,52 @@ sections:
             
           </div>
 
-          <div id="lithography-bay" class="content-panel" style="display: none;">
-            <h3 style="color: #8B1538; margin-bottom: 15px;">Lithography Bay</h3>
+          <div id="DUV-litho" class="content-panel" style="display: none;">
+            <h3 style="color: #8B1538; margin-bottom: 15px;">DUV Litho</h3>
             <p>
-              The Lithography Bay is a core area of the <strong><em>i-BRAIN</em></strong> Nanofabrication Facility, dedicated to high-precision patterning of micro- and nanoscale structures on wafers up to 200 mm (8 inches). 
+              The DUV Litho section is a core area of the <strong><em>i-BRAIN</em></strong> Nanofabrication Facility, dedicated to high-precision patterning of micro- and nanoscale structures on wafers up to 200 mm (8 inches). 
+              It houses state-of-the-art lithography tools:
+            </p>
+            
+          <!-- ✅ Stepper -->
+          <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+            <p><strong>ASML KrF Stepper:</strong> Deep-UV projection lithography down to 110 nm resolution on 200 mm wafers.</p>
+            <div style="text-align: center; margin: 15px 0;">
+              {{< figure src="stepper.png" alt="ASML KrF Stepper" width="80%" >}}
+            </div>
+          </div>
+
+          <!-- ✅ EBL -->
+          <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+            <p><strong>Electron-Beam Lithography (EBL) System:</strong> 50 kV operation for high-resolution patterning on wafers up to 200 mm.</p>
+          </div>
+
+          <!-- ✅ Maskless Aligner + 图片 -->
+          <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+            <p><strong>Maskless Aligner:</strong> Up to 300 mm wafer size, reticle resolution 600 nm, ideal for flexible and rapid prototyping.</p>
+            <div style="text-align: center; margin: 15px 0;">
+              {{< figure src="maskless.png" alt="Maskless Aligner" width="30%" >}}
+            </div>
+          </div>
+
+          <!-- ✅ Mask Aligner -->
+          <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+            <p><strong>Mask Aligner:</strong> Exposure area up to 210 × 210 mm, equipped with 365 nm, 405 nm, and 435 nm light sources for contact and proximity lithography.</p>
+          </div>
+
+          <!-- ✅ Supporting Equipment + 图片 -->
+          <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+            <p><strong>Supporting Equipment:</strong> Automated coater/developer tracks, spin coaters, and hotplates for full resist application and baking workflows.</p>
+            <div style="text-align: center; margin: 15px 0;">
+              {{< figure src="Automatic_coaterdeveloper track.png" alt="Automated Coater/Developer Track" width="40%" >}}
+            </div>
+          </div>
+          </div>
+
+          <div id="uv-litho" class="content-panel" style="display: none;">
+            <h3 style="color: #8B1538; margin-bottom: 15px;">UV Litho</h3>
+            <p>
+              The UV Litho section is a core area of the <strong><em>i-BRAIN</em></strong> Nanofabrication Facility, dedicated to high-precision patterning of micro- and nanoscale structures on wafers up to 200 mm (8 inches). 
               It houses state-of-the-art lithography tools:
             </p>
             
