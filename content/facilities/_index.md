@@ -87,7 +87,7 @@ sections:
             The cleanroom is organized into three bays that cover the full micro- and nanofabrication flow:
             <li><strong>Lithography:</strong> a DUV scanner with an automated coater/developer track, a mask aligner, and a maskless aligner.
             <li><strong>Thin-film deposition:</strong> two e-beam evaporators for metals.
-            <li><strong>Etching, stripping, and thermal processing:<strong> a plasma asher, an automated lift-off system, a rapid thermal processing (RTP) system, and process fume hoods for wet processing.
+            <li><strong>Etching, stripping, and thermal processing:a plasma asher, an automated lift-off system, a rapid thermal processing (RTP) system, and process fume hoods for wet processing.
             <li><strong>Metrology and characterization:<strong> a CD-SEM and a surface profiler.
             <br>By bringing these capabilities together in a user-focused environment, i-BRAIN supports the full journey from imagining a new device design, to state-of-the-art fabrication and device characterization. Our goal is to help researchers turn soft-electronics ideas into working prototypes.
           </ul>
@@ -105,38 +105,12 @@ sections:
             
           <!-- ✅ Stepper -->
           <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
-            <p><strong>ASML KrF Stepper:</strong> Deep-UV projection lithography down to 110 nm resolution on 200 mm wafers.</p>
+            <p><strong>ASML PAS5500 Stepper:</strong> Deep-UV projection lithography for 200 mm wafers, patterning features down to 110 nm or below with high overlay accuracy. It provides the precise, wafer-scale patterning needed to create and integrate soft-electronic devices, including components for advanced brain–computer interface (BCI) research.</p>
             <div style="text-align: center; margin: 15px 0;">
-              {{< figure src="stepper.png" alt="ASML KrF Stepper" width="80%" >}}
+              {{< figure src="stepper.png" alt="ASML PAS5500 Stepper" width="80%" >}}
             </div>
           </div>
 
-          <!-- ✅ EBL -->
-          <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
-            <p><strong>Electron-Beam Lithography (EBL) System:</strong> 50 kV operation for high-resolution patterning on wafers up to 200 mm.</p>
-          </div>
-
-          <!-- ✅ Maskless Aligner + 图片 -->
-          <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
-            <p><strong>Maskless Aligner:</strong> Up to 300 mm wafer size, reticle resolution 600 nm, ideal for flexible and rapid prototyping.</p>
-            <div style="text-align: center; margin: 15px 0;">
-              {{< figure src="maskless.png" alt="Maskless Aligner" width="30%" >}}
-            </div>
-          </div>
-
-          <!-- ✅ Mask Aligner -->
-          <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
-            <p><strong>Mask Aligner:</strong> Exposure area up to 210 × 210 mm, equipped with 365 nm, 405 nm, and 435 nm light sources for contact and proximity lithography.</p>
-          </div>
-
-          <!-- ✅ Supporting Equipment + 图片 -->
-          <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
-            <p><strong>Supporting Equipment:</strong> Automated coater/developer tracks, spin coaters, and hotplates for full resist application and baking workflows.</p>
-            <div style="text-align: center; margin: 15px 0;">
-              {{< figure src="Automatic_coaterdeveloper track.png" alt="Automated Coater/Developer Track" width="40%" >}}
-            </div>
-          </div>
-          </div>
 
           <div id="uv-litho" class="content-panel" style="display: none;">
             <h3 style="color: #8B1538; margin-bottom: 15px;">UV Litho</h3>
