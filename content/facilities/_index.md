@@ -88,7 +88,7 @@ sections:
             <li><strong>Lithography:</strong> a DUV scanner with an automated coater/developer track, a mask aligner, and a maskless aligner.
             <li><strong>Thin-film deposition:</strong> two e-beam evaporators for metals.
             <li><strong>Etching, stripping, and thermal processing:a plasma asher, an automated lift-off system, a rapid thermal processing (RTP) system, and process fume hoods for wet processing.
-            <li><strong>Metrology and characterization:<strong> a CD-SEM and a surface profiler.
+            <li><strong>Metrology and characterization: a CD-SEM and a surface profiler.
             <br>By bringing these capabilities together in a user-focused environment, i-BRAIN supports the full journey from imagining a new device design, to state-of-the-art fabrication and device characterization. Our goal is to help researchers turn soft-electronics ideas into working prototypes.
           </ul>
           </p>
@@ -130,6 +130,14 @@ sections:
             <p><strong>Mask Aligner:</strong> Exposure area up to 210 × 210 mm, equipped with 365 nm, 405 nm, and 435 nm light sources for contact and proximity lithography.</p>
           </div>
 
+          <!-- ✅ DWL 66+ Maskless Aligner + 图片 -->
+          <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+            <p><strong>DWL 66+ Maskless Aligner:</strong> It supports wafers up to 200 mm wafers and reticles up to 9 inch. Features multiple write heads to seamlessly balance precision and speed. With a maximum resolution of 200 nm it is ideal for flexible prototyping.</p>
+            <div style="text-align: center; margin: 15px 0;">
+              {{< figure src="DWL 66+ Maskless Aligner.jpg" alt="Maskless Aligner" width="30%" >}}
+            </div>
+          </div>
+          
           <!-- ✅ Supporting Equipment + 图片 -->
           <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
             <p><strong>Supporting Equipment:</strong> Automated coater/developer tracks, spin coaters, and hotplates for full resist application and baking workflows.</p>
