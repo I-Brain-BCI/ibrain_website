@@ -87,8 +87,8 @@ sections:
             The cleanroom is organized into three bays that cover the full micro- and nanofabrication flow:
             <li><strong>Lithography:</strong> a DUV scanner with an automated coater/developer track, a mask aligner, and a maskless aligner.
             <li><strong>Thin-film deposition:</strong> two e-beam evaporators for metals.
-            <li>Etching, stripping, and thermal processing:a plasma asher, an automated lift-off system, a rapid thermal processing (RTP) system, and process fume hoods for wet processing.
-            <li>Metrology and characterization: a CD-SEM and a surface profiler.
+            <li><strong>Etching, stripping, and thermal processing:</strong>a plasma asher, an automated lift-off system, a rapid thermal processing (RTP) system, and process fume hoods for wet processing.
+            <li><strong>Metrology and characterization</strong>: a CD-SEM and a surface profiler.
             <br>By bringing these capabilities together in a user-focused environment, i-BRAIN supports the full journey from imagining a new device design, to state-of-the-art fabrication and device characterization. Our goal is to help researchers turn soft-electronics ideas into working prototypes.
           </ul>
           </p>
@@ -96,7 +96,7 @@ sections:
             
           </div>
 
-          <div id="DUV-litho" class="content-panel" style="display: none;">
+          <div id="duv-litho" class="content-panel" style="display: none;">
             <h3 style="color: #8B1538; margin-bottom: 15px;">DUV Litho</h3>
             <p>
               The DUV Litho section is a core area of the <strong><em>i-BRAIN</em></strong> Nanofabrication Facility, dedicated to high-precision patterning of micro- and nanoscale structures on wafers up to 200 mm (8 inches). 
