@@ -203,6 +203,14 @@ sections:
             </p>
 
           <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+            <p><strong>Automated Lift-off System:</strong> The lift-off system automates the removal of photoresist and unwanted metal on top of it, leaving clean, precisely defined metal patterns. The system  targets uniform lift-off from 200 mm wafers
+            </p>
+            <div style="text-align: center; margin: 15px 0;">
+              {{< figure src="Lift-off Syst.jpg" alt="ASML KrF Stepper" width="50%" >}}
+            </div>
+          </div>   
+
+          <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
             <p><strong>CD-SEM:</strong> The CD-SEM is a scanning electron microscope built for automated, high-precision measurement of critical dimensions, including line width and spacing, with  nanometer resolution. It is used to develop and verify lithography and metalization processes uniform and repeatable across 200 mm wafers.</p>
             <div style="text-align: center; margin: 15px 0;">
               {{< figure src="CDSEM.png" alt="ASML KrF Stepper" width="50%" >}}
