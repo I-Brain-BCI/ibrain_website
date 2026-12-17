@@ -131,6 +131,36 @@ sections:
             </div>
           </div>
 
+          <!-- ✅ Maskless Aligner + 图片 -->
+          <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+            <p><strong>Maskless Aligner:</strong> Up to 300 mm wafer size, reticle resolution 600 nm, ideal for flexible and rapid prototyping.</p>
+            <div style="text-align: center; margin: 15px 0;">
+              {{< figure src="maskless.png" alt="Maskless Aligner" width="30%" >}}
+            </div>
+          </div>
+
+          <!-- ✅ Mask Aligner -->
+          <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+            <p><strong>Mask Aligner:</strong> Exposure area up to 210 × 210 mm, equipped with 365 nm, 405 nm, and 435 nm light sources for contact and proximity lithography.</p>
+          </div>
+
+          <!-- ✅ DWL 66+ Maskless Aligner + 图片 -->
+          <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+            <p><strong>DWL 66+ Maskless Aligner:</strong> It supports wafers up to 200 mm wafers and reticles up to 9 inch. Features multiple write heads to seamlessly balance precision and speed. With a maximum resolution of 200 nm it is ideal for flexible prototyping.</p>
+            <div style="text-align: center; margin: 15px 0;">
+              {{< figure src="DWL 66+ Maskless Aligner.jpg" alt="Maskless Aligner" width="30%" >}}
+            </div>
+          </div>
+          
+          <!-- ✅ Supporting Equipment + 图片 -->
+          <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+            <p><strong>Supporting Equipment:</strong> Automated coater/developer tracks, spin coaters, and hotplates for full resist application and baking workflows.</p>
+            <div style="text-align: center; margin: 15px 0;">
+              {{< figure src="Automatic_coaterdeveloper track.png" alt="Automated Coater/Developer Track" width="40%" >}}
+            </div>
+          </div>
+          </div>
+
           <div id="uv-litho" class="content-panel" style="display: none;">
             <h3 style="color: #8B1538; margin-bottom: 15px;">UV Litho</h3>
             <p>
