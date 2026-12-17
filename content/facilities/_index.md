@@ -143,17 +143,17 @@ sections:
             <p><strong>Electron-Beam Lithography (EBL) System:</strong> 50 kV operation for high-resolution patterning on wafers up to 200 mm.</p>
           </div>
 
-          <!-- ✅ Maskless Aligner + 图片 -->
+          <!-- ✅ SUSS MA8 Mask Aligner + 图片 -->
           <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
-            <p><strong>Maskless Aligner:</strong> Up to 300 mm wafer size, reticle resolution 600 nm, ideal for flexible and rapid prototyping.</p>
-            <div style="text-align: center; margin: 15px 0;">
-              {{< figure src="maskless.png" alt="Maskless Aligner" width="30%" >}}
+            <p><strong>Maskless Aligner:</strong> A mask aligner for contact and proximity UV lithography on wafers up to 200 mm. It aligns a photomask to the wafer and exposes the pattern, and it supports soft, hard, and vacuum contact modes. It is a flexible, fast tool for micrometer-scale patterning, prototyping, and thick-resist or lift-off processes.</p>
+            <div style="display: flex; justify-content: center; gap: 15px; margin: 15px 0;">
+              <div style="width: 48%;">
+                {{< figure src="SUSS MA8 Mask Aligner1.jpg" alt="TEL CLEAN TRACK 1" width="100%" >}}
+              </div>
+              <div style="width: 48%;">
+                {{< figure src="SUSS MA8 Mask Aligner2.jpg" alt="TEL CLEAN TRACK 2" width="100%" >}}
+              </div>
             </div>
-          </div>
-
-          <!-- ✅ Mask Aligner -->
-          <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
-            <p><strong>Mask Aligner:</strong> Exposure area up to 210 × 210 mm, equipped with 365 nm, 405 nm, and 435 nm light sources for contact and proximity lithography.</p>
           </div>
 
           <!-- ✅ DWL 66+ Maskless Aligner + 图片 -->
