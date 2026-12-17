@@ -138,11 +138,6 @@ sections:
               It houses state-of-the-art lithography tools:
             </p>
 
-          <!-- ✅ EBL -->
-          <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
-            <p><strong>Electron-Beam Lithography (EBL) System:</strong> 50 kV operation for high-resolution patterning on wafers up to 200 mm.</p>
-          </div>
-
           <!-- ✅ SUSS MA8 Mask Aligner + 图片 -->
           <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
             <p><strong>SUSS MA8 Mask Aligner:</strong> A mask aligner for contact and proximity UV lithography on wafers up to 200 mm. It aligns a photomask to the wafer and exposes the pattern, and it supports soft, hard, and vacuum contact modes. It is a flexible, fast tool for micrometer-scale patterning, prototyping, and thick-resist or lift-off processes.</p>
@@ -163,14 +158,7 @@ sections:
               {{< figure src="DWL 66+ Maskless Aligner.jpg" alt="Maskless Aligner" width="30%" >}}
             </div>
           </div>
-          
-          <!-- ✅ Supporting Equipment + 图片 -->
-          <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
-            <p><strong>Supporting Equipment:</strong> Automated coater/developer tracks, spin coaters, and hotplates for full resist application and baking workflows.</p>
-            <div style="text-align: center; margin: 15px 0;">
-              {{< figure src="Automatic_coaterdeveloper track.png" alt="Automated Coater/Developer Track" width="40%" >}}
-            </div>
-          </div>
+        
           </div>
 
           
