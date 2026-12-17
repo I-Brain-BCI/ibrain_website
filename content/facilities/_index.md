@@ -129,7 +129,8 @@ sections:
               </div>
             </div>
           </div>
-
+        </div>
+        
           <div id="uv-litho" class="content-panel" style="display: none;">
             <h3 style="color: #8B1538; margin-bottom: 15px;">UV Litho</h3>
             <p>
@@ -139,9 +140,28 @@ sections:
             
           <!-- ✅ Stepper -->
           <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
-            <p><strong>ASML KrF Stepper:</strong> Deep-UV projection lithography down to 110 nm resolution on 200 mm wafers.</p>
-            <div style="text-align: center; margin: 15px 0;">
-              {{< figure src="stepper.png" alt="ASML KrF Stepper" width="80%" >}}
+            <p><strong>ASML PAS5500 Stepper:</strong><br>
+            Deep-UV projection lithography for 200 mm wafers, patterning features down to 110 nm or below with high overlay accuracy. It provides the precise, wafer-scale patterning needed to create and integrate soft-electronic devices, including components for advanced brain–computer interface (BCI) research.</p>
+            <div style="display: flex; justify-content: center; gap: 15px; margin: 15px 0;">
+              <div style="width: 48%;">
+                {{< figure src="ASML PAS5500 Stepper1.png" alt="ASML PAS5500 Stepper 1" width="100%" >}}
+              </div>
+              <div style="width: 48%;">
+                {{< figure src="ASML PAS5500 Stepper2.jpg" alt="ASML PAS5500 Stepper 2" width="100%" >}}
+              </div>
+            </div>
+          </div>
+
+          <!-- ✅ TEL CLEAN TRACK -->
+          <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+            <p><strong>TEL CLEAN TRACK™ ACT™ 8Z Coater/Developer:</strong><br> An automated coater/developer system for wafers up to 200 mm, linked to the ASML stepper for an integrated lithography workflow. It automatically coats wafers with photoresist and develops them after exposure, with precise control of resist thickness and high coating uniformity. It supports consistent wafer-scale patterning for soft-electronic devices and advanced BCI research.</p>
+            <div style="display: flex; justify-content: center; gap: 15px; margin: 15px 0;">
+              <div style="width: 48%;">
+                {{< figure src="TEL CLEAN TRACK1.jpg" alt="TEL CLEAN TRACK 1" width="100%" >}}
+              </div>
+              <div style="width: 48%;">
+                {{< figure src="TEL CLEAN TRACK2.png" alt="TEL CLEAN TRACK 2" width="100%" >}}
+              </div>
             </div>
           </div>
 
@@ -200,8 +220,6 @@ sections:
               {{< figure src="Sputter.png" alt="ASML KrF Stepper" width="80%" >}}
             </div>
           </div>
-
-
 
           </div>
           
