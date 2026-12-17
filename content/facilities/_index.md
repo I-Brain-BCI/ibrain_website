@@ -145,7 +145,7 @@ sections:
 
           <!-- ✅ SUSS MA8 Mask Aligner + 图片 -->
           <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
-            <p><strong>Maskless Aligner:</strong> A mask aligner for contact and proximity UV lithography on wafers up to 200 mm. It aligns a photomask to the wafer and exposes the pattern, and it supports soft, hard, and vacuum contact modes. It is a flexible, fast tool for micrometer-scale patterning, prototyping, and thick-resist or lift-off processes.</p>
+            <p><strong>SUSS MA8 Mask Aligner:</strong> A mask aligner for contact and proximity UV lithography on wafers up to 200 mm. It aligns a photomask to the wafer and exposes the pattern, and it supports soft, hard, and vacuum contact modes. It is a flexible, fast tool for micrometer-scale patterning, prototyping, and thick-resist or lift-off processes.</p>
             <div style="display: flex; justify-content: center; gap: 15px; margin: 15px 0;">
               <div style="width: 48%;">
                 {{< figure src="SUSS MA8 Mask Aligner1.jpg" alt="TEL CLEAN TRACK 1" width="100%" >}}
@@ -203,7 +203,7 @@ sections:
             </p>
 
           <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
-            <p><strong>CD-SEM:</strong> High-resolution critical dimension measurement for nanoscale patterns.</p>
+            <p><strong>CD-SEM:</strong> The CD-SEM is a scanning electron microscope built for automated, high-precision measurement of critical dimensions, including line width and spacing, with  nanometer resolution. It is used to develop and verify lithography and metalization processes uniform and repeatable across 200 mm wafers.</p>
             <div style="text-align: center; margin: 15px 0;">
               {{< figure src="CDSEM.png" alt="ASML KrF Stepper" width="50%" >}}
             </div>
