@@ -107,44 +107,28 @@ sections:
           <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
             <p><strong>ASML PAS5500 Stepper:</strong><br>
             Deep-UV projection lithography for 200 mm wafers, patterning features down to 110 nm or below with high overlay accuracy. It provides the precise, wafer-scale patterning needed to create and integrate soft-electronic devices, including components for advanced brain–computer interface (BCI) research.</p>
-            <div style="text-align: center; margin: 15px 0;">
-              {{< figure src="stepper.png" alt="ASML PAS5500 Stepper" width="80%" >}}
+            <div style="display: flex; justify-content: center; gap: 15px; margin: 15px 0;">
+              <div style="width: 48%;">
+                {{< figure src="ASML PAS5500 Stepper1.png" alt="ASML PAS5500 Stepper 1" width="100%" >}}
+              </div>
+              <div style="width: 48%;">
+                {{< figure src="ASML PAS5500 Stepper2.png" alt="ASML PAS5500 Stepper 2" width="100%" >}}
+              </div>
             </div>
           </div>
 
-          <!-- ✅ EBL -->
+          <!-- ✅ TEL CLEAN TRACK -->
           <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
-            <p><strong>Electron-Beam Lithography (EBL) System:</strong> 50 kV operation for high-resolution patterning on wafers up to 200 mm.</p>
-          </div>
-
-          <!-- ✅ Maskless Aligner + 图片 -->
-          <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
-            <p><strong>Maskless Aligner:</strong> Up to 300 mm wafer size, reticle resolution 600 nm, ideal for flexible and rapid prototyping.</p>
-            <div style="text-align: center; margin: 15px 0;">
-              {{< figure src="maskless.png" alt="Maskless Aligner" width="30%" >}}
+            <p><strong>TEL CLEAN TRACK™ ACT™ 8Z Coater/Developer:
+            System:</strong> An automated coater/developer system for wafers up to 200 mm, linked to the ASML stepper for an integrated lithography workflow. It automatically coats wafers with photoresist and develops them after exposure, with precise control of resist thickness and high coating uniformity. It supports consistent wafer-scale patterning for soft-electronic devices and advanced BCI research.</p>
+            <div style="display: flex; justify-content: center; gap: 15px; margin: 15px 0;">
+              <div style="width: 48%;">
+                {{< figure src="TEL CLEAN TRACK1.jpg" alt="TEL CLEAN TRACK 1" width="100%" >}}
+              </div>
+              <div style="width: 48%;">
+                {{< figure src="TEL CLEAN TRACK2.png" alt="TEL CLEAN TRACK 2" width="100%" >}}
+              </div>
             </div>
-          </div>
-
-          <!-- ✅ Mask Aligner -->
-          <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
-            <p><strong>Mask Aligner:</strong> Exposure area up to 210 × 210 mm, equipped with 365 nm, 405 nm, and 435 nm light sources for contact and proximity lithography.</p>
-          </div>
-
-          <!-- ✅ DWL 66+ Maskless Aligner + 图片 -->
-          <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
-            <p><strong>DWL 66+ Maskless Aligner:</strong> It supports wafers up to 200 mm wafers and reticles up to 9 inch. Features multiple write heads to seamlessly balance precision and speed. With a maximum resolution of 200 nm it is ideal for flexible prototyping.</p>
-            <div style="text-align: center; margin: 15px 0;">
-              {{< figure src="DWL 66+ Maskless Aligner.jpg" alt="Maskless Aligner" width="30%" >}}
-            </div>
-          </div>
-          
-          <!-- ✅ Supporting Equipment + 图片 -->
-          <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
-            <p><strong>Supporting Equipment:</strong> Automated coater/developer tracks, spin coaters, and hotplates for full resist application and baking workflows.</p>
-            <div style="text-align: center; margin: 15px 0;">
-              {{< figure src="Automatic_coaterdeveloper track.png" alt="Automated Coater/Developer Track" width="40%" >}}
-            </div>
-          </div>
           </div>
 
           <div id="uv-litho" class="content-panel" style="display: none;">
@@ -180,6 +164,14 @@ sections:
             <p><strong>Mask Aligner:</strong> Exposure area up to 210 × 210 mm, equipped with 365 nm, 405 nm, and 435 nm light sources for contact and proximity lithography.</p>
           </div>
 
+          <!-- ✅ DWL 66+ Maskless Aligner + 图片 -->
+          <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+            <p><strong>DWL 66+ Maskless Aligner:</strong> It supports wafers up to 200 mm wafers and reticles up to 9 inch. Features multiple write heads to seamlessly balance precision and speed. With a maximum resolution of 200 nm it is ideal for flexible prototyping.</p>
+            <div style="text-align: center; margin: 15px 0;">
+              {{< figure src="DWL 66+ Maskless Aligner.jpg" alt="Maskless Aligner" width="30%" >}}
+            </div>
+          </div>
+          
           <!-- ✅ Supporting Equipment + 图片 -->
           <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
             <p><strong>Supporting Equipment:</strong> Automated coater/developer tracks, spin coaters, and hotplates for full resist application and baking workflows.</p>
