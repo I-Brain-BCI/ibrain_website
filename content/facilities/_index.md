@@ -99,8 +99,7 @@ sections:
           <div id="duv-litho" class="content-panel" style="display: none;">
             <h3 style="color: #8B1538; margin-bottom: 15px;">DUV Litho</h3>
             <p>
-              The DUV Litho section is a core area of the <strong><em>i-BRAIN</em></strong> Nanofabrication Facility, dedicated to high-precision patterning of micro- and nanoscale structures on wafers up to 200 mm (8 inches). 
-              It houses state-of-the-art lithography tools:
+              The DUV Lithography section is the core patterning area of the i-BRAIN Nanofabrication Facility. Its tools enable high-precision patterning of deep-submicron and nanoscale features. Processes across full wafers up to 200 mm support consistent, large-scale fabrication for soft electronics and brain-computer interfaces.
             </p>
             
           <!-- ✅ Stepper -->
@@ -134,8 +133,7 @@ sections:
           <div id="uv-litho" class="content-panel" style="display: none;">
             <h3 style="color: #8B1538; margin-bottom: 15px;">UV Litho</h3>
             <p>
-              The UV Litho section is a core area of the <strong><em>i-BRAIN</em></strong> Nanofabrication Facility, dedicated to high-precision patterning of micro- and nanoscale structures on wafers up to 200 mm (8 inches). 
-              It houses state-of-the-art lithography tools:
+              The UV Lithography section supports the fabrication of micro- and nanoscale patterns on wafers up to 200 mm. Its tools complement the DUV capabilities, offering flexible photolithography processes for soft-electronic materials and devices. From individual features and chip-level patterns to full-wafer structures, the section helps researchers develop soft electronics and brain-computer interface technologies.
             </p>
 
           <!-- ✅ SUSS MA8 Mask Aligner + 图片 -->
@@ -143,7 +141,7 @@ sections:
             <p><strong>SUSS MA8 Mask Aligner:</strong> A mask aligner for contact and proximity UV lithography on wafers up to 200 mm. It aligns a photomask to the wafer and exposes the pattern, and it supports soft, hard, and vacuum contact modes. It is a flexible, fast tool for micrometer-scale patterning, prototyping, and thick-resist or lift-off processes.</p>
             <div style="display: flex; justify-content: center; gap: 15px; margin: 15px 0;">
               <div style="width: 48%;">
-                {{< figure src="SUSS MA8 Mask Aligner1.jpg" alt="TEL CLEAN TRACK 1" width="100%" >}}
+                {{< figure src="SUSS MA8 Mask Aligner1.png" alt="TEL CLEAN TRACK 1" width="100%" >}}
               </div>
               <div style="width: 48%;">
                 {{< figure src="SUSS MA8 Mask Aligner2.jpg" alt="TEL CLEAN TRACK 2" width="100%" >}}
