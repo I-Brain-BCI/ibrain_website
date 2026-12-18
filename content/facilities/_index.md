@@ -227,6 +227,9 @@ sections:
 
           <div style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
             <p><strong>O₂ Plasma Asher:</strong> Surface treatment and photoresist removal using oxygen plasma for cleaning and pattern definition.</p>
+            <div style="text-align: center; margin: 15px 0;">
+              {{< figure src="O₂ Plasma Asher.jpg" alt="Maskless Aligner" width="30%" >}}
+            </div>
           </div> 
 
           </div>
